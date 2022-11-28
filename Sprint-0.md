@@ -22,6 +22,7 @@
 
 |  Atividade  |  Descrição |
 |-----------------|---|
+|**Responsáveis** | - |
 | **Issue**           |-|
 | **Pull Request**    | - |
 | **O que foi feito** | Descrever o que foi feito na sprint |
