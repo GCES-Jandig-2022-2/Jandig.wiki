@@ -1,5 +1,18 @@
 # Sprint 0
 
+## Tabela de versão
+ 
+| Versão | Data | Modificação | Autor |
+|-|-|:-:|:-:|
+| 0.1 | 25/11/2022 | Criação do Documento e da wiki | Jonathan Oliveira |
+| 0.2 | 29/11/2022 | Adição de informções e estruturas gerais | Luiz Hnerique |
+
+*Tabela 1: versionamento*
+
+## Objetivo da Sprint
+
+<p align="justify">&emsp;&emsp;A presente sprint destina-se a ambientação e configuração do projeto, onde os membros devem entender o contexto da aplicação e suas politicas.</p>
+
 ## Período
 
 * **14/11/2022** a **29/11/2022**
@@ -18,6 +31,8 @@
 | 19/0036761  |  [Pedro Victor Lima Torreão](https://github.com/B3holder2) |
 | 18/0145363  |  [Yan Andrade de Sena](https://github.com/yandrade1305) |
 
+*Tabela 2: participantes*
+
 ## Atividades
 
 |  Atividade  |  Descrição |
@@ -28,3 +43,5 @@
 | **O que foi feito** | Descrever o que foi feito na sprint |
 | **Problemas**       | Descrição da issue |  
 | **Solução**         | -  |
+
+*Tabela 3: atividade 1*
