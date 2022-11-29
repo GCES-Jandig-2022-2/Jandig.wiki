@@ -6,6 +6,7 @@
 |:-:|-|:-:|:-:|
 | 0.1 | 25/11/2022 | Criação do Documento e da wiki | [Jonathan Oliveira](https://github.com/Jonathan-Oliveira) |
 | 0.2 | 29/11/2022 | Adição de informações e estruturas gerais | [Luiz Henrique](https://github.com/luiz-herique) |
+| 0.3 | 25/11/2022 | Revisão do documento | [Jonathan Oliveira](https://github.com/Jonathan-Oliveira) |
 
 *Tabela 1: versionamento*
 
@@ -38,11 +39,11 @@
 |  Atividade  |  Descrição |
 |-----------------|---|
 |**Responsáveis** | Todos os integrantes |
-| **Issue**           | Configurar ambeinte |
+| **Issue**           | Configurar ambiente|
 | **Pull Request**    | - |
-| **O que foi feito** | Nesta Sprint todos os membros configuraram seu ambiente de desenvolvimento em seus respectivos computadores |
-| **Problemas**       | Houve dificuldades relacionadas a erros inesperados durante o processo |  
-| **Solução**         | Como solução aos problemas enfrentados os membros utilizarão veículos de comunicação da equipe para compartilhar experiências e resolver os problemas enfrentados |
+| **O que foi feito** | Todos os membros configuraram seu ambiente de desenvolvimento em seus respectivos computadores |
+| **Problemas**       | Houve dificuldades relacionadas a erros inesperados durante o processo, como por exemplo com o docker |  
+| **Solução**         | Como solução aos problemas enfrentados os membros utilizaram veículos de comunicação da equipe (Telegram) para compartilhar experiências e resolver os problemas enfrentados. Para solucionar o problema do docker foi preciso adaptar o arquivo de configuração do docker-compose.yml adicionando o contexto do build  |
 
 
 *Tabela 3: atividade 1*
@@ -53,7 +54,7 @@
 |**Responsáveis** | Todos os integrantes |
 | **Issue**           | Leitura das politicas de contribuição e comunicação |
 | **Pull Request**    | - |
-| **O que foi feito** | Nesta Sprint todos os membros leram as políticas de contribuição e entenderão como deveria ser realizado a comunicação no ecossistema do Jandig |
+| **O que foi feito** | Nesta Sprint todos os membros leram as políticas de contribuição e entenderam como deveria ser realizado a comunicação no ecossistema do Jandig |
 | **Problemas**       | - |  
 | **Solução**         | - |
 
@@ -65,7 +66,7 @@
 |**Responsáveis** | Todos os integrantes |
 | **Issue**           | Comunicar-se com o meta coach |
 | **Pull Request**    | - |
-| **O que foi feito** | Foi realizado o contato inicial com o meta coach onde foram obtidas algumas orientações |
+| **O que foi feito** | Foi realizado o contato inicial com o meta coach onde foram obtidas algumas orientações, como por exemplo se ambientar com  arte virtual para nos encontros focar na parte mais técnica da solução |
 | **Problemas**       | Não foi possível devido a conflitos de horário marcar uma reunião com o Meta Coach durante a primeira Sprint |  
 | **Solução**         | O grupo está se comunicando com o Meta coach para realizar uma reunião ao início da próxima sprint |
 
