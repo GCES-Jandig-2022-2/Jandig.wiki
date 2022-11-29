@@ -5,7 +5,7 @@
 | Versão | Data | Modificação | Autor |
 |-|-|:-:|:-:|
 | 0.1 | 25/11/2022 | Criação do Documento e da wiki | Jonathan Oliveira |
-| 0.2 | 29/11/2022 | Adição de informções e estruturas gerais | Luiz Hnerique |
+| 0.2 | 29/11/2022 | Adição de informções e estruturas gerais | Luiz Henrique |
 
 *Tabela 1: versionamento*
 
