@@ -3,9 +3,9 @@
 ## Tabela de versão
  
 | Versão | Data | Modificação | Autor |
-|-|-|:-:|:-:|
-| 0.1 | 25/11/2022 | Criação do Documento e da wiki | Jonathan Oliveira |
-| 0.2 | 29/11/2022 | Adição de informções e estruturas gerais | Luiz Henrique |
+|:-:|-|:-:|:-:|
+| 0.1 | 25/11/2022 | Criação do Documento e da wiki | [Jonathan Oliveira](https://github.com/Jonathan-Oliveira) |
+| 0.2 | 29/11/2022 | Adição de informações e estruturas gerais | [Luiz Henrique](https://github.com/luiz-herique) |
 
 *Tabela 1: versionamento*
 
