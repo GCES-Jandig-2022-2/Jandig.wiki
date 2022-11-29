@@ -37,11 +37,37 @@
 
 |  Atividade  |  Descrição |
 |-----------------|---|
-|**Responsáveis** | - |
-| **Issue**           |-|
+|**Responsáveis** | Todos os integrantes |
+| **Issue**           | Configurar ambeinte |
 | **Pull Request**    | - |
-| **O que foi feito** | Descrever o que foi feito na sprint |
-| **Problemas**       | Descrição da issue |  
-| **Solução**         | -  |
+| **O que foi feito** | Nesta Sprint todos os membros configuraram seu ambiente de desenvolvimento em seus respectivos computadores |
+| **Problemas**       | Houve dificuldades relacionadas a erros inesperados durante o processo |  
+| **Solução**         | Como solução aos problemas enfrentados os membros utilizarão veículos de comunicação da equipe para compartilhar experiências e resolver os problemas enfrentados |
+
 
 *Tabela 3: atividade 1*
+
+
+|  Atividade  |  Descrição |
+|-----------------|---|
+|**Responsáveis** | Todos os integrantes |
+| **Issue**           | Leitura das politicas de contribuição e comunicação |
+| **Pull Request**    | - |
+| **O que foi feito** | Nesta Sprint todos os membros leram as políticas de contribuição e entenderão como deveria ser realizado a comunicação no ecossistema do Jandig |
+| **Problemas**       | - |  
+| **Solução**         | - |
+
+
+*Tabela 4: atividade 2*
+
+|  Atividade  |  Descrição |
+|-----------------|---|
+|**Responsáveis** | Todos os integrantes |
+| **Issue**           | Comunicar-se com o meta coach |
+| **Pull Request**    | - |
+| **O que foi feito** | Foi realizado o contato inicial com o meta coach onde foram obtidas algumas orientações |
+| **Problemas**       | Não foi possível devido a conflitos de horário marcar uma reunião com o Meta Coach durante a primeira Sprint |  
+| **Solução**         | O grupo está se comunicando com o Meta coach para realizar uma reunião ao início da próxima sprint |
+
+
+*Tabela 5: atividade 3*
