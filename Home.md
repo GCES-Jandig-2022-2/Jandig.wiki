@@ -4,7 +4,7 @@
 
 - Antonio Chaves[@AntonioRangelC](https://github.com/AntonioRangelC)
 - Brenno Silva [@brenno-silva](https://github.com/brenno-silva)
-- Cauê Mateus [](https://github.com)
+- Cauê Mateus [@caue96](https://github.com/caue96)
 - João Chaves [@JPedroCh](https://github.com/JPedroCh)
 - Jonathan Oliveira [@Jonathan-Oliveira](https://github.com/Jonathan-Oliveira)
 - Lude Ribeiro [@luderibeiro](https://github.com/luderibeiro)

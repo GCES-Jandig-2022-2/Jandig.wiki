@@ -10,7 +10,7 @@
 | -- | -- |
 | 18/0098021  |  [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
 | 19/0025379  |  [Brenno Oliveira Silva](https://github.com/B3holder2) |
-| 14/0056068  |  [Cauê Mateus Oliveira](https://github.com) |
+| 14/0056068  |  [Cauê Mateus Oliveira](https://github.com/caue96) |
 | 18/0123203  |  [João Pedro Alves da Silva Chaves](https://github.com/JPedroCh) |
 | 18/0103580  |  [Jonathan Jorge Barbosa Oliveira](https://github.com/Jonathan-Oliveira) |
 | 15/0137770  |  [Lude Yuri de Castro Ribeiro](https://github.com/luderibeiro) |
