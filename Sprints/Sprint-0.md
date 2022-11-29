@@ -12,7 +12,7 @@
 
 ## Objetivo da Sprint
 
-<p align="justify">&emsp;&emsp;A presente sprint destina-se a ambientação e configuração do projeto, onde os membros devem entender o contexto da aplicação e suas politicas.</p>
+<p align="justify">&emsp;&emsp;A presente sprint destina-se a ambientação e configuração do projeto, onde os membros devem entender o contexto da aplicação e suas políticas.</p>
 
 ## Período
 
@@ -52,7 +52,7 @@
 |  Atividade  |  Descrição |
 |-----------------|---|
 |**Responsáveis** | Todos os integrantes |
-| **Issue**           | Leitura das politicas de contribuição e comunicação |
+| **Issue**           | Leitura das políticas de contribuição e comunicação |
 | **Pull Request**    | - |
 | **O que foi feito** | Nesta Sprint todos os membros leram as políticas de contribuição e entenderam como deveria ser realizado a comunicação no ecossistema do Jandig |
 | **Problemas**       | - |  
@@ -79,7 +79,7 @@
 |**Responsáveis** | Todos os integrantes |
 | **Issue**           | Definir a metodologia |
 | **Pull Request**    | - |
-| **O que foi feito** | Foi discutido e definido as metodologias de gerenciamento que serrão utilizadas |
+| **O que foi feito** | Foi discutido e definido as metodologias de gerenciamento que serão utilizadas |
 | **Problemas**       | - |  
 | **Solução**         | - |
 
