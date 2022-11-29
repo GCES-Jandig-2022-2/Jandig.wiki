@@ -72,3 +72,16 @@
 
 
 *Tabela 5: atividade 3*
+
+
+|  Atividade  |  Descrição |
+|-----------------|---|
+|**Responsáveis** | Todos os integrantes |
+| **Issue**           | Definir a metodologia |
+| **Pull Request**    | - |
+| **O que foi feito** | Foi discutido e definido as metodologias de gerenciamento que serrão utilizadas |
+| **Problemas**       | - |  
+| **Solução**         | - |
+
+
+*Tabela 5: atividade 3*
