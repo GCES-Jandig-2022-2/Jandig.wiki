@@ -10,7 +10,7 @@
 
 ## Objetivo da Sprint
 
-<p align="justify">&emsp;&emsp;A presente sprint destina-se a ambientação e configuração do projeto, onde os membros devem entender o contexto da aplicação e suas políticas.</p>
+<p align="justify">&emsp;&emsp;A presente sprint destina-se a execução de issues do janding </p>
 
 ## Período
 
@@ -33,16 +33,25 @@
 *Tabela 2: participantes*
 
 ## Atividades
-
 |  Atividade  |  Descrição |
-|-----------------|---|
-|**Responsáveis** | - |
-| **Issue**           |- |
+|---------------------|---|
+|**Responsáveis**     | - |
+| **Issue**           | - |
 | **Pull Request**    | - |
 | **O que foi feito** | - |
 | **Problemas**       | - |  
 | **Solução**         | - |
 
+*Tabela 3: template de tabela de atividade*
 
-*Tabela 3: atividade 1*
 
+|  Atividade  |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)  |
+| **Issue**           | [issue#498](https://github.com/memeLab/Jandig/issues/498) |
+| **Pull Request**    | - |
+| **O que foi feito** | Criação da issue |
+| **Problemas**       | Rodar o projeto seguindo os passos do README.md |  
+| **Solução**         | Atualizar a documentação do readme e corrigir o arquivo de docker |
+
+*Tabela 4: Atividade [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)*
