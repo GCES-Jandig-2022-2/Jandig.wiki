@@ -49,8 +49,8 @@
 |-----------------|---|
 |**Responsáveis** | [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)  |
 | **Issue**           | [issue#498](https://github.com/memeLab/Jandig/issues/498) |
-| **Pull Request**    | - |
-| **O que foi feito** | Criação da issue |
+| **Pull Request**    | [pr#500](https://github.com/memeLab/Jandig/pull/500) |
+| **O que foi feito** | Criação da issue, correção do problema com build do projeto e criação do pr |
 | **Problemas**       | Rodar o projeto seguindo os passos do README.md |  
 | **Solução**         | Atualizar a documentação do readme e corrigir o arquivo de docker |
 
