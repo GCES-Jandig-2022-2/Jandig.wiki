@@ -5,6 +5,7 @@
 | Versão | Data | Modificação | Autor |
 |:-:|-|:-:|:-:|
 | 0.1 | 29/11/2022 | Criação do Documento sprint 1 | [Jonathan Oliveira](https://github.com/Jonathan-Oliveira) |
+| 0.2 | 10/12/2022 | Adicionando atividades | [Luiz Henrique](https://github.com/) |
 
 *Tabela 1: versionamento*
 
@@ -45,7 +46,7 @@
 *Tabela 3: template de tabela de atividade*
 
 
-|  Atividade  |  Descrição |
+|  Atividade  1 |  Descrição |
 |-----------------|---|
 |**Responsáveis** | [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)  |
 | **Issue**           | [issue#498](https://github.com/memeLab/Jandig/issues/498) |
@@ -56,8 +57,7 @@
 
 *Tabela 4: Atividade [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)*
 
-|  Atividade  |  Descrição |
-|---------------------|---|
+|  Atividade  2 |  Descrição |
 |**Responsáveis**     | [João Pedro Chaves](https://github.com/JPedroCh)  |
 | **Issue**           | [issue#478](https://github.com/memeLab/Jandig/issues/478) |
 | **Pull Request**    | - |
@@ -66,3 +66,58 @@
 | **Solução**         | Foi enviada uma mensagem na página da issue explicando a situação. |
 
 *Tabela 5: Atividade [João Pedro Chaves](https://github.com/JPedroCh)*
+
+|  Atividade 3 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2), [Brenno Oliveira](https://github.com/) |
+| **Issue**           | [issue#503](https://github.com/memeLab/Jandig/issues/503) |
+| **Pull Request**    | - |
+| **O que foi feito** | - |
+| **Problemas**       |  |  
+| **Solução**         |  |
+
+*Tabela 6: Atividade [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2)*
+
+|  Atividade 3 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2) |
+| **Issue**           | [issue#503](https://github.com/memeLab/Jandig/issues/503) |
+| **Pull Request**    | - |
+| **O que foi feito** | - |
+| **Problemas**       |  |  
+| **Solução**         |  |
+
+*Tabela 6: Atividade [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2)*
+
+|  Atividade 4 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Antonio Rangel](https://github.com/AntonioRangelC), [Brenno Oliveira](https://github.com/) |
+| **Issue**           | [issue#465](https://github.com/memeLab/Jandig/issues/465) |
+| **Pull Request**    | - |
+| **O que foi feito** |  |
+| **Problemas**       |  |  
+| **Solução**         |  |
+
+*Tabela 7: Atividade [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2)*
+
+|  Atividade 5 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [João Pedro](https://github.com/JPedroCh) |
+| **Issue**           | [issue#478](https://github.com/memeLab/Jandig/issues/478) |
+| **Pull Request**    | - |
+| **O que foi feito** |  |
+| **Problemas**       |  |  
+| **Solução**         |  |
+
+*Tabela 8: Atividade [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2)*
+
+|  Atividade 6 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Yan Andrade](https://github.com/yandrade1305) |
+| **Issue**           | [issue#242](https://github.com/memeLab/Jandig/issues/242) |
+| **Pull Request**    | - |
+| **O que foi feito** |  |
+| **Problemas**       |  |  
+| **Solução**         |  |
+
+*Tabela 9: Atividade [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2)*
