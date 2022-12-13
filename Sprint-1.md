@@ -53,5 +53,15 @@
 | **O que foi feito** | Criação da issue, correção do problema com build do projeto e criação do pr |
 | **Problemas**       | Rodar o projeto seguindo os passos do README.md |  
 | **Solução**         | Atualizar a documentação do readme e corrigir o arquivo de docker |
-
 *Tabela 4: Atividade [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)*
+
+|  Atividade  |  Descrição |
+|---------------------|---|
+|**Responsáveis**     | [João Pedro Chaves](https://github.com/JPedroCh)  |
+| **Issue**           | [issue#478](https://github.com/memeLab/Jandig/issues/478) |
+| **Pull Request**    | - |
+| **O que foi feito** | Estudo sobre responsividade mobile e usabilidade, seguindo relatórios e verificações de usabilidade mobile da Google |
+| **Problemas**       | Issue aparentemente já corrigida, pois o viewport está aplicado, porém os commits nos arquivos foram feitos antes da issue ser aberta. |  
+| **Solução**         | - |
+
+*Tabela 5: Atividade [João Pedro Chaves](https://github.com/JPedroCh)*
