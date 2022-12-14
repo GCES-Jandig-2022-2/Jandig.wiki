@@ -78,23 +78,12 @@
 
 *Tabela 6: Atividade [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2)*
 
-|  Atividade 3 |  Descrição |
-|-----------------|---|
-|**Responsáveis** | [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2) |
-| **Issue**           | [issue#503](https://github.com/memeLab/Jandig/issues/503) |
-| **Pull Request**    | - |
-| **O que foi feito** | - |
-| **Problemas**       |  |  
-| **Solução**         |  |
-
-*Tabela 6: Atividade [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2)*
-
 |  Atividade 4 |  Descrição |
 |-----------------|---|
 |**Responsáveis** | [Antonio Rangel](https://github.com/AntonioRangelC), [Brenno Oliveira](https://github.com/) |
 | **Issue**           | [issue#465](https://github.com/memeLab/Jandig/issues/465) |
 | **Pull Request**    | - |
-| **O que foi feito** |  |
+| **O que foi feito** | Correção do bug no header da Help Page |
 | **Problemas**       |  |  
 | **Solução**         |  |
 
