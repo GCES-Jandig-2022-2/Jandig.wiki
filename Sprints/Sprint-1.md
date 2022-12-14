@@ -91,17 +91,6 @@
 
 *Tabela 7: Atividade [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2)*
 
-|  Atividade 5 |  Descrição |
-|-----------------|---|
-|**Responsáveis** | [João Pedro](https://github.com/JPedroCh) |
-| **Issue**           | [issue#478](https://github.com/memeLab/Jandig/issues/478) |
-| **Pull Request**    | - |
-| **O que foi feito** |  |
-| **Problemas**       |  |  
-| **Solução**         |  |
-
-*Tabela 8: Atividade [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2)*
-
 |  Atividade 6 |  Descrição |
 |-----------------|---|
 |**Responsáveis** | [Yan Andrade](https://github.com/yandrade1305) |
