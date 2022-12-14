@@ -23,7 +23,7 @@
 |Matrícula | Aluno |
 | -- | -- |
 | 18/0098021  |  [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
-| 19/0025379  |  [Brenno Oliveira Silva](https://github.com/B3holder2) |
+| 19/0025379  |  [Brenno Oliveira Silva](https://github.com/brenno-silva) |
 | 14/0056068  |  [Cauê Mateus Oliveira](https://github.com/caue96) |
 | 18/0123203  |  [João Pedro Alves da Silva Chaves](https://github.com/JPedroCh) |
 | 18/0103580  |  [Jonathan Jorge Barbosa Oliveira](https://github.com/Jonathan-Oliveira) |
@@ -71,25 +71,25 @@
 
 |  Atividade 3 |  Descrição |
 |-----------------|---|
-|**Responsáveis** | [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2), [Brenno Oliveira](https://github.com/) |
+|**Responsáveis** | [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2), [Brenno Oliveira Silva](https://github.com/brenno-silva) |
 | **Issue**           | [issue#503](https://github.com/memeLab/Jandig/issues/503) |
 | **Pull Request**    | - |
 | **O que foi feito** | Criação da Issue, estudo da plataforma e da atual documentação do protótipo de alta fidelidade |
 | **Problemas**       | Documentação atual está pouco detalhada |  
 | **Solução**         | Atualizar e aprimorar o readme.md e criação de prototype.md |
 
-*Tabela 6: Atividade [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2)*
+*Tabela 6: Atividade [Luiz Henrique Fernandes Zamprogno](https://github.com/luiz-herique), [Pedro Victor](https://github.com/B3holder2), [Brenno Oliveira Silva](https://github.com/brenno-silva)*
 
 |  Atividade 4 |  Descrição |
 |-----------------|---|
-|**Responsáveis** | [Antonio Rangel](https://github.com/AntonioRangelC), [Brenno Oliveira](https://github.com/) |
+|**Responsáveis** | [Antonio Rangel](https://github.com/AntonioRangelC), [Brenno Oliveira Silva](https://github.com/brenno-silva) |
 | **Issue**           | [issue#465](https://github.com/memeLab/Jandig/issues/465) |
 | **Pull Request**    | - |
 | **O que foi feito** | Criação de um header na Help Page |
 | **Problemas**       |  |  
 | **Solução**         |  |
 
-*Tabela 7: Atividade [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2)*
+*Tabela 7: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC), [Brenno Oliveira Silva](https://github.com/brenno-silva)*
 
 |  Atividade 5 |  Descrição |
 |-----------------|---|
@@ -100,4 +100,4 @@
 | **Problemas**       |  |  
 | **Solução**         |  |
 
-*Tabela 8: Atividade [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2)*
+*Tabela 8: Atividade [Yan Andrade de Sena](https://github.com/yandrade1305)*
