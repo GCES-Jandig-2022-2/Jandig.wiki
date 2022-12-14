@@ -6,6 +6,7 @@
 |:-:|-|:-:|:-:|
 | 0.1 | 29/11/2022 | Criação do Documento sprint 1 | [Jonathan Oliveira](https://github.com/Jonathan-Oliveira) |
 | 0.2 | 10/12/2022 | Adicionando atividades | [Luiz Henrique](https://github.com/) |
+| 0.3 | 10/14/2022 | Adicionando descrição das atividades | [Pedro Torreão](https://github.com/B3holder2) |
 
 *Tabela 1: versionamento*
 
@@ -58,6 +59,7 @@
 *Tabela 4: Atividade [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)*
 
 |  Atividade  2 |  Descrição |
+|-----------------|---|
 |**Responsáveis**     | [João Pedro Chaves](https://github.com/JPedroCh)  |
 | **Issue**           | [issue#478](https://github.com/memeLab/Jandig/issues/478) |
 | **Pull Request**    | - |
@@ -83,7 +85,7 @@
 |**Responsáveis** | [Antonio Rangel](https://github.com/AntonioRangelC), [Brenno Oliveira](https://github.com/) |
 | **Issue**           | [issue#465](https://github.com/memeLab/Jandig/issues/465) |
 | **Pull Request**    | - |
-| **O que foi feito** | Correção do bug no header da Help Page |
+| **O que foi feito** | Criação de um header na Help Page |
 | **Problemas**       |  |  
 | **Solução**         |  |
 
