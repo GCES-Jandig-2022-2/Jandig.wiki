@@ -72,9 +72,9 @@
 |**Responsáveis** | [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2), [Brenno Oliveira](https://github.com/) |
 | **Issue**           | [issue#503](https://github.com/memeLab/Jandig/issues/503) |
 | **Pull Request**    | - |
-| **O que foi feito** | - |
-| **Problemas**       |  |  
-| **Solução**         |  |
+| **O que foi feito** | Criação da Issue, estudo da plataforma e da atual documentação do protótipo de alta fidelidade |
+| **Problemas**       | Documentação atual está pouco detalhada |  
+| **Solução**         | Atualizar e aprimorar o readme.md e criação de prototype.md |
 
 *Tabela 6: Atividade [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2)*
 
