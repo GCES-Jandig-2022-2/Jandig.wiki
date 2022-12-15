@@ -64,9 +64,9 @@
 |**Responsáveis**     | [João Pedro Chaves](https://github.com/JPedroCh)  |
 | **Issue**           | [issue#478](https://github.com/memeLab/Jandig/issues/478) |
 | **Pull Request**    | - |
-| **O que foi feito** | Estudo sobre responsividade mobile e usabilidade, seguindo relatórios e verificações de usabilidade mobile da Google |
-| **Problemas**       | Issue aparentemente já corrigida, pois o viewport está aplicado, porém os commits nos arquivos foram feitos antes da issue ser aberta. |  
-| **Solução**         | Foi enviada uma mensagem na página da issue explicando a situação. |
+| **O que foi feito** | Estudo sobre usabilidade mobile, seguindo relatórios e verificações da Google, foi enviada mensagem na issue para mais informações e também foi adicionada a tag no arquivo citado na issue, após resposta da equipe. |
+| **Problemas**       | Sem problemas. |  
+| **Solução**         | Foi adicionada a tag html com o viewport |
 
 *Tabela 5: Atividade [João Pedro Chaves](https://github.com/JPedroCh)*
 
