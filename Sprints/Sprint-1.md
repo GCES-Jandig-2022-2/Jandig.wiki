@@ -135,3 +135,5 @@
 | **O que foi feito** | Criação da issue. O problema foi relatado pelo meta-coach Pablo em uma reunião, e agora a issue está registrada |
 | **Problemas**       | Quantidade elevada de elementos sendo renderizados em um modal, que faz com que computadores mais lentos tenham dificuldade em executar a página  |  
 | **Solução**         | Criar um sistema de paginação para mostrar menos elementos por página  |
+
+*Tabela 11: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
