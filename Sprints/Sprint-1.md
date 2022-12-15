@@ -8,7 +8,8 @@
 | 0.2 | 10/12/2022 | Adicionando atividades | [Luiz Henrique](https://github.com/) |
 | 0.3 | 10/14/2022 | Adicionando descrição das atividades | [Pedro Torreão](https://github.com/B3holder2) |
 | 0.4 | 29/11/2022 | Adição das atividades 9 e 10| [Jonathan Oliveira](https://github.com/Jonathan-Oliveira) |
-| 0.5 | 29/11/2022 | Atualização da atividade 5 | [João Pedro Chaves](https://github.com/JPedroCh)
+| 0.5 | 29/11/2022 | Atualização da atividade 5 | [João Pedro Chaves](https://github.com/JPedroCh) |
+| 0.6 | 14/12/2022 | Adição da atividade 11 | [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
 
 *Tabela 1: versionamento*
 
@@ -125,3 +126,12 @@
 | **Solução**         |-|
 
 *Tabela 10: Atividade [João Pedro Chaves](https://github.com/JPedroCh) e [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)*
+
+|  Atividade 11 |  Descrição |
+|---------------------|---|
+|**Responsáveis**     | [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
+| **Issue**           | [issue#507](https://github.com/memeLab/Jandig/issues/507) |
+| **Pull Request**    | - |
+| **O que foi feito** | Criação da issue. O problema foi relatado pelo meta-coach Pablo em uma reunião, e agora a issue está registrada |
+| **Problemas**       | Quantidade elevada de elementos sendo renderizados em um modal, que faz com que computadores mais lentos tenham dificuldade em executar a página  |  
+| **Solução**         | Criar um sistema de paginação para mostrar menos elementos por página  |
