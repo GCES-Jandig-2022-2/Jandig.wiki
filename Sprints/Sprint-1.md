@@ -7,6 +7,7 @@
 | 0.1 | 29/11/2022 | Criação do Documento sprint 1 | [Jonathan Oliveira](https://github.com/Jonathan-Oliveira) |
 | 0.2 | 10/12/2022 | Adicionando atividades | [Luiz Henrique](https://github.com/) |
 | 0.3 | 10/14/2022 | Adicionando descrição das atividades | [Pedro Torreão](https://github.com/B3holder2) |
+| 0.4 | 29/11/2022 | Adição das atividades 9 e 10| [Jonathan Oliveira](https://github.com/Jonathan-Oliveira) |
 
 *Tabela 1: versionamento*
 
@@ -112,3 +113,14 @@
 | **Solução**         | Corrigir os erros de lint removendo variáveis não utilizadas |
 
 *Tabela 9: Atividade [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)*
+
+|  Atividade  10 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [João Pedro Chaves](https://github.com/JPedroCh) e [Jonathan Oliveira](https://github.com/Jonathan-Oliveira) |
+| **Issue**           | [issue#506](https://github.com/memeLab/Jandig/issues/506) |
+| **Pull Request**    | - |
+| **O que foi feito** | Criação da issue reportando como reproduzir o erro encontrado. |
+| **Problemas**       | Ao testar a aplicação em produção foi identificado um erro que o usuário conseguia acessar outra conta ao alterar o idioma. |  
+| **Solução**         |-|
+
+*Tabela 10: Atividade [João Pedro Chaves](https://github.com/JPedroCh) e [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)*
