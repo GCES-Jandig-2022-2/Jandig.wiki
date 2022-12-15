@@ -8,6 +8,7 @@
 | 0.2 | 10/12/2022 | Adicionando atividades | [Luiz Henrique](https://github.com/) |
 | 0.3 | 10/14/2022 | Adicionando descrição das atividades | [Pedro Torreão](https://github.com/B3holder2) |
 | 0.4 | 29/11/2022 | Adição das atividades 9 e 10| [Jonathan Oliveira](https://github.com/Jonathan-Oliveira) |
+| 0.5 | 29/11/2022 | Atualização da atividade 5 | [João Pedro Chaves](https://github.com/JPedroCh)
 
 *Tabela 1: versionamento*
 
