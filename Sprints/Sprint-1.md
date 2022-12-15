@@ -101,3 +101,14 @@
 | **Solução**         |  |
 
 *Tabela 8: Atividade [Yan Andrade de Sena](https://github.com/yandrade1305)*
+
+|  Atividade  9 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)  |
+| **Issue**           | [issue#499](https://github.com/memeLab/Jandig/issues/499) |
+| **Pull Request**    | [pr#501](https://github.com/memeLab/Jandig/pull/501) |
+| **O que foi feito** | Criação da issue, correção dos erros de lint e criação do pr |
+| **Problemas**       | Warnings de lint quebrando a pipeline do projeto |  
+| **Solução**         | Corrigir os erros de lint removendo variáveis não utilizadas |
+
+*Tabela 9: Atividade [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)*
