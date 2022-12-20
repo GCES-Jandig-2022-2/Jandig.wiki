@@ -152,16 +152,8 @@
 
 *Tabela 11: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
 
-| Atividade 12 | Descrição |
-|---------------------|---|
-|**Responsáveis**     | [Luiz Henrique](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
-| **Issue**           | [issue#509](https://github.com/memeLab/Jandig/issues/509) |
-| **Pull Request**    | [Translate and reorganize the help page #509](https://github.com/memeLab/Jandig/pull/510) |
-| **O que foi feito** | Os três membros do grupo realizaram a tradução para inglês de páginas de ajuda do Jandig |
-| **Problemas**       | O membro Antonio teve problemas para executar a aplicação e ver as alterações funcionando   |  
-| **Solução**         | - |
 
-*Tabela 12: Atividade [Luiz Henrique](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
+*Tabela 13: Atividade [Luiz Henrique](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
 
 | Atividade 13 | Descrição |
 |---------------------|---|
@@ -172,7 +164,7 @@
 | **Problemas**       |  |  
 | **Solução**         | - |
 
-*Tabela 13: Atividade [Yan Andrade](https://github.com/yandrade1305)*
+*Tabela 14: Atividade [Yan Andrade](https://github.com/yandrade1305)*
 
 | Atividade 14 | Descrição |
 |---------------------|---|
@@ -183,7 +175,7 @@
 | **Problemas**       |  |  
 | **Solução**         | - |
 
-*Tabela 14: Atividade [Yan Andrade](https://github.com/yandrade1305)*
+*Tabela 15: Atividade [Yan Andrade](https://github.com/yandrade1305)*
 
 | Atividade 15 | Descrição |
 |---------------------|---|
@@ -194,4 +186,4 @@
 | **Problemas**       |  |  
 | **Solução**         | - |
 
-*Tabela 15: Atividade [Yan Andrade](https://github.com/yandrade1305)*
+*Tabela 16: Atividade [Yan Andrade](https://github.com/yandrade1305)*
