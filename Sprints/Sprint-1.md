@@ -5,7 +5,7 @@
 | Versão | Data | Modificação | Autor |
 |:-:|-|:-:|:-:|
 | 0.1 | 29/11/2022 | Criação do Documento sprint 1 | [Jonathan Oliveira](https://github.com/Jonathan-Oliveira) |
-| 0.2 | 10/12/2022 | Adicionando atividades | [Luiz Henrique](https://github.com/) |
+| 0.2 | 10/12/2022 | Adicionando atividades | [Luiz Henrique](https://github.com/luiz-hfz) |
 | 0.3 | 10/14/2022 | Adicionando descrição das atividades | [Pedro Torreão](https://github.com/B3holder2) |
 | 0.4 | 29/11/2022 | Adição das atividades 9 e 10| [Jonathan Oliveira](https://github.com/Jonathan-Oliveira) |
 | 0.5 | 29/11/2022 | Atualização da atividade 5 | [João Pedro Chaves](https://github.com/JPedroCh) |
@@ -74,14 +74,14 @@
 
 |  Atividade 3 |  Descrição |
 |-----------------|---|
-|**Responsáveis** | [Luiz Henrique](https://github.com/), [Pedro Victor](https://github.com/B3holder2), [Brenno Oliveira Silva](https://github.com/brenno-silva) |
+|**Responsáveis** | [Luiz Henrique](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Brenno Oliveira Silva](https://github.com/brenno-silva) |
 | **Issue**           | [issue#503](https://github.com/memeLab/Jandig/issues/503) |
 | **Pull Request**    | - |
 | **O que foi feito** | Criação da Issue, estudo da plataforma e da atual documentação do protótipo de alta fidelidade |
 | **Problemas**       | Documentação atual está pouco detalhada |  
 | **Solução**         | Atualizar e aprimorar o readme.md e criação de prototype.md |
 
-*Tabela 6: Atividade [Luiz Henrique Fernandes Zamprogno](https://github.com/luiz-herique), [Pedro Victor](https://github.com/B3holder2), [Brenno Oliveira Silva](https://github.com/brenno-silva)*
+*Tabela 6: Atividade [Luiz Henrique Fernandes Zamprogno](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Brenno Oliveira Silva](https://github.com/brenno-silva)*
 
 |  Atividade 4 |  Descrição |
 |-----------------|---|
@@ -137,3 +137,14 @@
 | **Solução**         | Criar um sistema de paginação para mostrar menos elementos por página  |
 
 *Tabela 11: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
+
+| Atividade 12 | Descrição |
+|---------------------|---|
+|**Responsáveis**     | [Luiz Henrique](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
+| **Issue**           | [issue#509](https://github.com/memeLab/Jandig/issues/509) |
+| **Pull Request**    | [Translate and reorganize the help page #509](https://github.com/memeLab/Jandig/pull/510) |
+| **O que foi feito** | Os três membros do grupo realizaram a tradução para inglês de páginas de ajuda do Jandig |
+| **Problemas**       | O membro Antonio teve problemas para executar a aplicação e ver as alterações funcionando   |  
+| **Solução**         | - |
+
+*Tabela 12: Atividade [Luiz Henrique](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
