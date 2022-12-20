@@ -10,6 +10,7 @@
 | 0.4 | 29/11/2022 | Adição das atividades 9 e 10| [Jonathan Oliveira](https://github.com/Jonathan-Oliveira) |
 | 0.5 | 29/11/2022 | Atualização da atividade 5 | [João Pedro Chaves](https://github.com/JPedroCh) |
 | 0.6 | 14/12/2022 | Adição da atividade 11 | [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
+| 0.7 | 20/12/2022 | Adição da atividade 13, 14 e 15 e alterando atividade 5 | [Yan Andrade](https://github.com/yandrade1305) |
 
 *Tabela 1: versionamento*
 
@@ -100,7 +101,7 @@
 | **Issue**           | [issue#242](https://github.com/memeLab/Jandig/issues/242) |
 | **Pull Request**    | - |
 | **O que foi feito** |  |
-| **Problemas**       |  |  
+| **Problemas**       | Por falta de conhecimento do membro ele deixou de lado essa issue e foi atrás de outras que saberia trabalhar melhor |  
 | **Solução**         |  |
 
 *Tabela 8: Atividade [Yan Andrade de Sena](https://github.com/yandrade1305)*
@@ -148,3 +149,49 @@
 | **Solução**         | - |
 
 *Tabela 12: Atividade [Luiz Henrique](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
+
+*Tabela 11: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
+
+| Atividade 12 | Descrição |
+|---------------------|---|
+|**Responsáveis**     | [Luiz Henrique](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
+| **Issue**           | [issue#509](https://github.com/memeLab/Jandig/issues/509) |
+| **Pull Request**    | [Translate and reorganize the help page #509](https://github.com/memeLab/Jandig/pull/510) |
+| **O que foi feito** | Os três membros do grupo realizaram a tradução para inglês de páginas de ajuda do Jandig |
+| **Problemas**       | O membro Antonio teve problemas para executar a aplicação e ver as alterações funcionando   |  
+| **Solução**         | - |
+
+*Tabela 12: Atividade [Luiz Henrique](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
+
+| Atividade 13 | Descrição |
+|---------------------|---|
+|**Responsáveis**     | [Yan Andrade](https://github.com/yandrade1305) |
+| **Issue**           | [issue#13](https://github.com/memeLab/Jandig/issues/13) |
+| **Pull Request**    |  |
+| **O que foi feito** | Revisar artigo sobre exposições em realidade aumentada |
+| **Problemas**       |  |  
+| **Solução**         | - |
+
+*Tabela 13: Atividade [Yan Andrade](https://github.com/yandrade1305)*
+
+| Atividade 14 | Descrição |
+|---------------------|---|
+|**Responsáveis**     | [Yan Andrade](https://github.com/yandrade1305) |
+| **Issue**           | [issue#31](https://github.com/memeLab/Jandig/issues/31) |
+| **Pull Request**    |  |
+| **O que foi feito** | Revisar dois tutoriais (um em inglês e outro em português) sobre como publicar as obras utilizando o Jandig |
+| **Problemas**       |  |  
+| **Solução**         | - |
+
+*Tabela 14: Atividade [Yan Andrade](https://github.com/yandrade1305)*
+
+| Atividade 15 | Descrição |
+|---------------------|---|
+|**Responsáveis**     | [Yan Andrade](https://github.com/yandrade1305) |
+| **Issue**           | [issue#23](https://github.com/memeLab/Jandig/issues/23) |
+| **Pull Request**    |  |
+| **O que foi feito** | Revisar documento de manual de identidade do Jandig |
+| **Problemas**       |  |  
+| **Solução**         | - |
+
+*Tabela 15: Atividade [Yan Andrade](https://github.com/yandrade1305)*
