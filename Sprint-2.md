@@ -58,7 +58,7 @@
 
 |  Atividade  2 |  Descrição |
 |-----------------|---|
-|**Responsáveis** | [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
+|**Responsáveis** | [Antonio Rangel Chaves](https://github.com/AntonioRangelC), [João Pedro Alves da Silva Chaves](https://github.com/JPedroCh) e [Jonathan Jorge Barbosa Oliveira](https://github.com/Jonathan-Oliveira)  |
 | **Issue**           | [issue#507](https://github.com/memeLab/Jandig/issues/507) |
 | **Pull Request**    | [pr#511](https://github.com/memeLab/Jandig/pull/511) |
 | **O que foi feito** | Criação da paginação na tela de cadastro de ArtWork. Juntamente com [João Pedro](https://github.com/orgs/GCES-Jandig-2022-2/people/JPedroCh) e [Jonathan](https://github.com/Jonathan-Oliveira) mudamos o backend para que ele mande apenas a quantidade de marcadores e objetos que a página do frontend suporta, e fizemos os ícones com a numeração das páginas. |
