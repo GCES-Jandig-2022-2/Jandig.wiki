@@ -1,0 +1,57 @@
+# Sprint 1
+
+## Tabela de versão
+ 
+| Versão | Data | Modificação | Autor |
+|:-:|-|:-:|:-:|
+| 0.1 | 16/01/2022 | Criação do Documento sprint 2 | [Brenno Silva](https://github.com/brenno-silva) |
+
+*Tabela 1: versionamento*
+
+## Objetivo da Sprint
+
+<p align="justify">&emsp;&emsp;A presente sprint destina-se a execução de issues do janding </p>
+
+## Período
+
+* **02/01/2023** a **16/01/2023**
+
+## Participantes
+
+|Matrícula | Aluno |
+| -- | -- |
+| 18/0098021  |  [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
+| 19/0025379  |  [Brenno Oliveira Silva](https://github.com/brenno-silva) |
+| 14/0056068  |  [Cauê Mateus Oliveira](https://github.com/caue96) |
+| 18/0123203  |  [João Pedro Alves da Silva Chaves](https://github.com/JPedroCh) |
+| 18/0103580  |  [Jonathan Jorge Barbosa Oliveira](https://github.com/Jonathan-Oliveira) |
+| 15/0137770  |  [Lude Yuri de Castro Ribeiro](https://github.com/luderibeiro) |
+| 19/0033681  |  [Luiz Henrique Fernandes Zamprogno](https://github.com/luiz-herique) |
+| 19/0036761  |  [Pedro Victor Lima Torreão](https://github.com/B3holder2) |
+| 18/0145363  |  [Yan Andrade de Sena](https://github.com/yandrade1305) |
+
+*Tabela 2: participantes*
+
+## Atividades
+|  Atividade  |  Descrição |
+|---------------------|---|
+|**Responsáveis**     | - |
+| **Issue**           | - |
+| **Pull Request**    | - |
+| **O que foi feito** | - |
+| **Problemas**       | - |  
+| **Solução**         | - |
+
+*Tabela 3: template de tabela de atividade*
+
+
+|  Atividade  1 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Brenno Oliveira Silva](https://github.com/brenno-silva) |
+| **Issue**           | [issue#428](https://github.com/memeLab/Jandig/issues/428) |
+| **Pull Request**    | [pr#512](https://github.com/memeLab/Jandig/pull/512) |
+| **O que foi feito** | Correção no tratamento de um dos campos de login |
+| **Problemas**       | - |  
+| **Solução**         | Trocar função que estava sendo utilizada |
+
+*Tabela 4: Atividade [Brenno Silva](https://github.com/brenno-silva)*
