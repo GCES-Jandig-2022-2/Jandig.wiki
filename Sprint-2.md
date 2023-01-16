@@ -55,3 +55,14 @@
 | **Solução**         | Trocar função que estava sendo utilizada |
 
 *Tabela 4: Atividade [Brenno Silva](https://github.com/brenno-silva)*
+
+|  Atividade  2 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
+| **Issue**           | [issue#507](https://github.com/memeLab/Jandig/issues/507) |
+| **Pull Request**    | [pr#511](https://github.com/memeLab/Jandig/pull/511) |
+| **O que foi feito** | Criação da paginação na tela de cadastro de ArtWork. Juntamente com [João Pedro](https://github.com/orgs/GCES-Jandig-2022-2/people/JPedroCh) e [Jonathan](https://github.com/Jonathan-Oliveira) mudamos o backend para que ele mande apenas a quantidade de marcadores e objetos que a página do frontend suporta, e fizemos os ícones com a numeração das páginas. |
+| **Problemas**       | - |  
+| **Solução**         | Paginação das funcionalidades de selecionar marcadores e objetos |
+
+*Tabela 5: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
