@@ -89,7 +89,7 @@
 
 *Tabela 7: Atividade [Yan Andrade de Sena](https://github.com/yandrade1305)*
 
-|  Atividade  4 |  Descrição |
+|  Atividade  5 |  Descrição |
 |-----------------|---|
 |**Responsáveis** | [Luiz Henrique](https://github.com/luiz-hfz) |
 | **Issue**           | [issue#513](https://github.com/memeLab/Jandig/issues/513) |
