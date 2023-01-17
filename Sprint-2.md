@@ -78,7 +78,7 @@
 
 *Tabela 6: Atividade [Yan Andrade de Sena](https://github.com/yandrade1305)*
 
-|  Atividade  3 |  Descrição |
+|  Atividade  4 |  Descrição |
 |-----------------|---|
 |**Responsáveis** | [Yan Andrade de Sena](https://github.com/yandrade1305) |
 | **Issue**           | [issue#31](https://github.com/memeLab/Jandig/issues/31) |
@@ -88,3 +88,14 @@
 | **Solução**         | - |
 
 *Tabela 7: Atividade [Yan Andrade de Sena](https://github.com/yandrade1305)*
+
+|  Atividade  4 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Luiz Henrique](https://github.com/) |
+| **Issue**           | [issue#513](https://github.com/memeLab/Jandig/issues/513) |
+| **Pull Request**    | https://github.com/memeLab/Jandig/pull/514 |
+| **O que foi feito** | Foi corrigido um componente que não estava com o comportamento correto. |
+| **Problemas**       | Tive problemas familiares relacionados problemas de saude. |  
+| **Solução**         | - |
+
+*Tabela 8: Atividade [Luiz Henrique](https://github.com/)*
