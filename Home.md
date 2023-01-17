@@ -8,7 +8,7 @@
 - João Chaves [@JPedroCh](https://github.com/JPedroCh)
 - Jonathan Oliveira [@Jonathan-Oliveira](https://github.com/Jonathan-Oliveira)
 - Lude Ribeiro [@luderibeiro](https://github.com/luderibeiro)
-- Luiz Henrique [@luiz-herique](https://github.com/luiz-herique)
+- Luiz Henrique [@luiz-herique](https://github.com/luiz-hfz)
 - Pedro Torreão [@B3holder2](https://github.com/B3holder2)
 - Yan Sena [@yandrade1305](https://github.com/yandrade1305)
 

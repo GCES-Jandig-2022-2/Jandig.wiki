@@ -26,7 +26,7 @@
 | 18/0123203  |  [João Pedro Alves da Silva Chaves](https://github.com/JPedroCh) |
 | 18/0103580  |  [Jonathan Jorge Barbosa Oliveira](https://github.com/Jonathan-Oliveira) |
 | 15/0137770  |  [Lude Yuri de Castro Ribeiro](https://github.com/luderibeiro) |
-| 19/0033681  |  [Luiz Henrique Fernandes Zamprogno](https://github.com/luiz-herique) |
+| 19/0033681  |  [Luiz Henrique Fernandes Zamprogno](https://github.com/luiz-hfz) |
 | 19/0036761  |  [Pedro Victor Lima Torreão](https://github.com/B3holder2) |
 | 18/0145363  |  [Yan Andrade de Sena](https://github.com/yandrade1305) |
 
@@ -91,11 +91,11 @@
 
 |  Atividade  4 |  Descrição |
 |-----------------|---|
-|**Responsáveis** | [Luiz Henrique](https://github.com/) |
+|**Responsáveis** | [Luiz Henrique](https://github.com/luiz-hfz) |
 | **Issue**           | [issue#513](https://github.com/memeLab/Jandig/issues/513) |
 | **Pull Request**    | https://github.com/memeLab/Jandig/pull/514 |
 | **O que foi feito** | Foi corrigido um componente que não estava com o comportamento correto. |
 | **Problemas**       | Tive problemas familiares relacionados problemas de saude. |  
 | **Solução**         | - |
 
-*Tabela 8: Atividade [Luiz Henrique](https://github.com/)*
+*Tabela 8: Atividade [Luiz Henrique](https://github.com/luiz-hfz/)*
