@@ -66,3 +66,25 @@
 | **Solução**         | Paginação das funcionalidades de selecionar marcadores e objetos |
 
 *Tabela 5: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
+
+|  Atividade  3 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Yan Andrade de Sena](https://github.com/yandrade1305) |
+| **Issue**           | [issue#13](https://github.com/memeLab/Jandig/issues/13) |
+| **Pull Request**    | - |
+| **O que foi feito** | Revisão e edição de um artigo onde levanta todas as exposições utilizando AR |
+| **Problemas**       | - |  
+| **Solução**         | - |
+
+*Tabela 6: Atividade [Yan Andrade de Sena](https://github.com/yandrade1305)*
+
+|  Atividade  3 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Yan Andrade de Sena](https://github.com/yandrade1305) |
+| **Issue**           | [issue#31](https://github.com/memeLab/Jandig/issues/31) |
+| **Pull Request**    | - |
+| **O que foi feito** | Revisão de dois documentos que ensinam a utilizar a plataforma Jandig (tutorial tanto em português quanto em inglês) |
+| **Problemas**       | - |  
+| **Solução**         | - |
+
+*Tabela 7: Atividade [Yan Andrade de Sena](https://github.com/yandrade1305)*
