@@ -99,3 +99,14 @@
 | **Solução**         | - |
 
 *Tabela 8: Atividade [Luiz Henrique](https://github.com/luiz-hfz/)*
+
+|  Atividade  6 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Luiz Henrique](https://github.com/luiz-hfz) |
+| **Issue**           | [issue#515](https://github.com/memeLab/Jandig/issues/513) |
+| **Pull Request**    | https://github.com/memeLab/Jandig/pull/516 |
+| **O que foi feito** | Foi realizado a tradução dos elementos faltantes na tela de login |
+| **Problemas**       | Tive problemas familiares relacionados problemas de saude. |  
+| **Solução**         | - |
+
+*Tabela 9: Atividade [Luiz Henrique](https://github.com/luiz-hfz/)*
