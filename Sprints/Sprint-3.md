@@ -67,3 +67,14 @@
 | **Solução**         | - |
 
 *Tabela 5: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
+
+|  Atividade  4 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Luiz Henrique](https://github.com/luiz-hfz/) |
+| **Issue**           | [issue#518](https://github.com/memeLab/Jandig/issues/523) |
+| **Pull Request**    | https://github.com/memeLab/Jandig/pull/524 |
+| **O que foi feito** | Realizei a confecção da tag de tradução faltante na pagina de Sobre Nós o que possibilitou a tradução automatica da pagina através de tradução do python |
+| **Problemas**       | - |  
+| **Solução**         | - |
+
+*Tabela 6: Atividade [Luiz Henrique](https://github.com/luiz-hfz/)*
