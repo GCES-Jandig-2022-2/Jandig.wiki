@@ -20,7 +20,7 @@
 
 | Matrícula | Aluno | Quantidade de Commits |  Quantidade de PR's Abertos | Quantidade de PR's Aceitos |
 | -- | -- | -- | -- | -- |
-| 18/0098021  |  [Antonio Rangel](https://github.com/AntonioRangelC) | | | |
+| 18/0098021  |  [Antonio Rangel](https://github.com/AntonioRangelC) | 1 | 1 | 0 |
 | 19/0025379  |  [Brenno Oliveira](https://github.com/brenno-silva) | 6 | 2 | 1 |
 | 14/0056068  |  [Cauê Mateus](https://github.com/caue96) | | | |
 | 18/0123203  |  [João Pedro](https://github.com/JPedroCh) | | | |
