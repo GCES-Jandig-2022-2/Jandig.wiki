@@ -63,8 +63,8 @@
 | **Issue**           | [issue#518](https://github.com/memeLab/Jandig/issues/518) |
 | **Pull Request**    | https://github.com/memeLab/Jandig/pull/522 |
 | **O que foi feito** | Juntamente com [Jonathan Jorge Barbosa Oliveira](https://github.com/Jonathan-Oliveira) e [João Pedro Alves da Silva Chaves](https://github.com/JPedroCh) adicionamos paginação no módulo "Minha Coleção", para que a página não fique sobrecarregada com muitos GIFs ou imagens |
-| **Problemas**       | - |  
-| **Solução**         | - |
+| **Problemas**       | Fazer paginação quando há muitos elementos. É preciso deixar dinâmico os número de paginas |  
+| **Solução**         | Adicionar no todo no trecho de implementação do código alertando a necessidade |
 
 *Tabela 5: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
 
