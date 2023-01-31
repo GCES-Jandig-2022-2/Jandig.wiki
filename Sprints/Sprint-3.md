@@ -56,3 +56,14 @@
 | **Solução**         | - |
 
 *Tabela 4: Atividade [Brenno Oliveira](https://github.com/brenno-silva/)*
+
+|  Atividade  3 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
+| **Issue**           | [issue#518](https://github.com/memeLab/Jandig/issues/518) |
+| **Pull Request**    |  |
+| **O que foi feito** | Juntamente com [Jonathan Jorge Barbosa Oliveira](https://github.com/Jonathan-Oliveira) e [João Pedro Alves da Silva Chaves](https://github.com/JPedroCh) adicionamos paginação no módulo "Minha Coleção", para que a página não fique sobrecarregada com muitos GIFs ou imagens |
+| **Problemas**       | - |  
+| **Solução**         | - |
+
+*Tabela 5: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
