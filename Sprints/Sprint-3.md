@@ -61,7 +61,7 @@
 |-----------------|---|
 |**Responsáveis** | [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
 | **Issue**           | [issue#518](https://github.com/memeLab/Jandig/issues/518) |
-| **Pull Request**    |  |
+| **Pull Request**    | https://github.com/memeLab/Jandig/pull/522 |
 | **O que foi feito** | Juntamente com [Jonathan Jorge Barbosa Oliveira](https://github.com/Jonathan-Oliveira) e [João Pedro Alves da Silva Chaves](https://github.com/JPedroCh) adicionamos paginação no módulo "Minha Coleção", para que a página não fique sobrecarregada com muitos GIFs ou imagens |
 | **Problemas**       | - |  
 | **Solução**         | - |
