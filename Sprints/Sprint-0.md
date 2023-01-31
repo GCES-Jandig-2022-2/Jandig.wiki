@@ -5,14 +5,15 @@
 | Versão | Data | Modificação | Autor |
 |:-:|-|:-:|:-:|
 | 0.1 | 25/11/2022 | Criação do Documento e da wiki | [Jonathan Oliveira](https://github.com/Jonathan-Oliveira) |
-| 0.2 | 29/11/2022 | Adição de informações e estruturas gerais | [Luiz Henrique](https://github.com/luiz-herique) |
+| 0.2 | 29/11/2022 | Adição de informações e estruturas gerais | [Luiz Henrique](https://github.com/luiz-hfz) |
 | 0.3 | 25/11/2022 | Revisão do documento | [Jonathan Oliveira](https://github.com/Jonathan-Oliveira) |
+| 0.4 | 31/01/2023 | Refatoração documento | [Luiz Henrique](https://github.com/luiz-hfz) |
 
 *Tabela 1: versionamento*
 
 ## Objetivo da Sprint
 
-<p align="justify">&emsp;&emsp;A presente sprint destina-se a ambientação e configuração do projeto, onde os membros devem entender o contexto da aplicação e suas políticas.</p>
+<p align="justify">&emsp;&emsp;A presente sprint destina-se a ambientação e configuração do projeto, onde os membros devem entender o contexto da aplicação e suas políticas, de maneira a estar preparado para contribuir ao mesmo.</p>
 
 ## Período
 

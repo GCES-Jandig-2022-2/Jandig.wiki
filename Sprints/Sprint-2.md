@@ -5,12 +5,13 @@
 | Versão | Data | Modificação | Autor |
 |:-:|-|:-:|:-:|
 | 0.1 | 16/01/2022 | Criação do Documento sprint 2 | [Brenno Silva](https://github.com/brenno-silva) |
+| 0.4 | 31/01/2023 | Refatoração documento | [Luiz Henrique](https://github.com/luiz-hfz) |
 
 *Tabela 1: versionamento*
 
 ## Objetivo da Sprint
 
-<p align="justify">&emsp;&emsp;A presente sprint destina-se a execução de issues do janding </p>
+<p align="justify">&emsp;&emsp;A presente sprint destina-se a execução de issues do janding de baixa a media complexidade com o objetivo de agregar funcionalidades a plataforma.</p>
 
 ## Período
 
@@ -33,17 +34,6 @@
 *Tabela 2: participantes*
 
 ## Atividades
-|  Atividade  |  Descrição |
-|---------------------|---|
-|**Responsáveis**     | - |
-| **Issue**           | - |
-| **Pull Request**    | - |
-| **O que foi feito** | - |
-| **Problemas**       | - |  
-| **Solução**         | - |
-
-*Tabela 3: template de tabela de atividade*
-
 
 |  Atividade  1 |  Descrição |
 |-----------------|---|
@@ -54,7 +44,7 @@
 | **Problemas**       | - |  
 | **Solução**         | Trocar função que estava sendo utilizada |
 
-*Tabela 4: Atividade [Brenno Silva](https://github.com/brenno-silva)*
+*Tabela 3: Atividade [Brenno Silva](https://github.com/brenno-silva)*
 
 |  Atividade  2 |  Descrição |
 |-----------------|---|
@@ -65,7 +55,7 @@
 | **Problemas**       | - |  
 | **Solução**         | Paginação das funcionalidades de selecionar marcadores e objetos |
 
-*Tabela 5: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
+*Tabela 4: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
 
 |  Atividade  3 |  Descrição |
 |-----------------|---|
@@ -76,7 +66,7 @@
 | **Problemas**       | - |  
 | **Solução**         | - |
 
-*Tabela 6: Atividade [Yan Andrade de Sena](https://github.com/yandrade1305)*
+*Tabela 5: Atividade [Yan Andrade de Sena](https://github.com/yandrade1305)*
 
 |  Atividade  4 |  Descrição |
 |-----------------|---|
@@ -87,26 +77,26 @@
 | **Problemas**       | - |  
 | **Solução**         | - |
 
-*Tabela 7: Atividade [Yan Andrade de Sena](https://github.com/yandrade1305)*
+*Tabela 5: Atividade [Yan Andrade de Sena](https://github.com/yandrade1305)*
 
 |  Atividade  5 |  Descrição |
 |-----------------|---|
 |**Responsáveis** | [Luiz Henrique](https://github.com/luiz-hfz) |
 | **Issue**           | [issue#513](https://github.com/memeLab/Jandig/issues/513) |
-| **Pull Request**    | https://github.com/memeLab/Jandig/pull/514 |
+| **Pull Request**    | https://github.com/memeLab/Jandig/pull/514 (Merged) |
 | **O que foi feito** | Foi corrigido um componente que não estava com o comportamento correto. |
 | **Problemas**       | Tive problemas familiares relacionados problemas de saude. |  
 | **Solução**         | - |
 
-*Tabela 8: Atividade [Luiz Henrique](https://github.com/luiz-hfz/)*
+*Tabela 6: Atividade [Luiz Henrique](https://github.com/luiz-hfz/)*
 
 |  Atividade  6 |  Descrição |
 |-----------------|---|
 |**Responsáveis** | [Luiz Henrique](https://github.com/luiz-hfz) |
 | **Issue**           | [issue#515](https://github.com/memeLab/Jandig/issues/513) |
-| **Pull Request**    | https://github.com/memeLab/Jandig/pull/516 |
+| **Pull Request**    | https://github.com/memeLab/Jandig/pull/516 (Merged) |
 | **O que foi feito** | Foi realizado a tradução dos elementos faltantes na tela de login |
 | **Problemas**       | Tive problemas familiares relacionados problemas de saude. |  
 | **Solução**         | - |
 
-*Tabela 9: Atividade [Luiz Henrique](https://github.com/luiz-hfz/)*
+*Tabela 7: Atividade [Luiz Henrique](https://github.com/luiz-hfz/)*

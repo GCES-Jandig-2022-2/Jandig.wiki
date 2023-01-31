@@ -11,12 +11,13 @@
 | 0.5 | 29/11/2022 | Atualização da atividade 5 | [João Pedro Chaves](https://github.com/JPedroCh) |
 | 0.6 | 14/12/2022 | Adição da atividade 11 | [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
 | 0.7 | 20/12/2022 | Adição da atividade 13, 14 e 15 e alterando atividade 5 | [Yan Andrade](https://github.com/yandrade1305) |
+| 0.8 | 31/01/2023 | Refatoração documento | [Luiz Henrique](https://github.com/luiz-hfz) |
 
 *Tabela 1: versionamento*
 
 ## Objetivo da Sprint
 
-<p align="justify">&emsp;&emsp;A presente sprint destina-se a execução de issues do janding </p>
+<p align="justify">&emsp;&emsp;A presente sprint destina-se a execução de issues iniciais do janding, afim de entender sua estrutura interna.</p>
 
 ## Período
 
@@ -38,18 +39,6 @@
 
 *Tabela 2: participantes*
 
-## Atividades
-|  Atividade  |  Descrição |
-|---------------------|---|
-|**Responsáveis**     | - |
-| **Issue**           | - |
-| **Pull Request**    | - |
-| **O que foi feito** | - |
-| **Problemas**       | - |  
-| **Solução**         | - |
-
-*Tabela 3: template de tabela de atividade*
-
 
 |  Atividade  1 |  Descrição |
 |-----------------|---|
@@ -60,7 +49,7 @@
 | **Problemas**       | Rodar o projeto seguindo os passos do README.md |  
 | **Solução**         | Atualizar a documentação do readme e corrigir o arquivo de docker |
 
-*Tabela 4: Atividade [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)*
+*Tabela 3: Atividade [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)*
 
 |  Atividade  2 |  Descrição |
 |-----------------|---|
@@ -71,18 +60,18 @@
 | **Problemas**       | Sem problemas. |  
 | **Solução**         | Foi adicionada a tag html com o viewport |
 
-*Tabela 5: Atividade [João Pedro Chaves](https://github.com/JPedroCh)*
+*Tabela 4: Atividade [João Pedro Chaves](https://github.com/JPedroCh)*
 
 |  Atividade 3 |  Descrição |
 |-----------------|---|
 |**Responsáveis** | [Luiz Henrique](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Brenno Oliveira Silva](https://github.com/brenno-silva) |
 | **Issue**           | [issue#503](https://github.com/memeLab/Jandig/issues/503) |
-| **Pull Request**    | - |
+| **Pull Request**    | https://github.com/memeLab/Jandig/pull/504 (Aberto) |
 | **O que foi feito** | Criação da Issue, estudo da plataforma e da atual documentação do protótipo de alta fidelidade |
 | **Problemas**       | Documentação atual está pouco detalhada |  
-| **Solução**         | Atualizar e aprimorar o readme.md e criação de prototype.md |
+| **Solução**         | Atualizamos e aprimoramos o readme.md e criamos o prototype.md para documentar o protótipo. |
 
-*Tabela 6: Atividade [Luiz Henrique Fernandes Zamprogno](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Brenno Oliveira Silva](https://github.com/brenno-silva)*
+*Tabela 5: Atividade [Luiz Henrique Fernandes Zamprogno](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Brenno Oliveira Silva](https://github.com/brenno-silva)*
 
 |  Atividade 4 |  Descrição |
 |-----------------|---|
@@ -93,7 +82,7 @@
 | **Problemas**       |  |  
 | **Solução**         |  |
 
-*Tabela 7: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC), [Brenno Oliveira Silva](https://github.com/brenno-silva)*
+*Tabela 6: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC), [Brenno Oliveira Silva](https://github.com/brenno-silva)*
 
 |  Atividade 5 |  Descrição |
 |-----------------|---|
@@ -104,9 +93,9 @@
 | **Problemas**       | Por falta de conhecimento do membro ele deixou de lado essa issue e foi atrás de outras que saberia trabalhar melhor |  
 | **Solução**         |  |
 
-*Tabela 8: Atividade [Yan Andrade de Sena](https://github.com/yandrade1305)*
+*Tabela 7: Atividade [Yan Andrade de Sena](https://github.com/yandrade1305)*
 
-|  Atividade  9 |  Descrição |
+|  Atividade  6 |  Descrição |
 |-----------------|---|
 |**Responsáveis** | [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)  |
 | **Issue**           | [issue#499](https://github.com/memeLab/Jandig/issues/499) |
@@ -115,9 +104,9 @@
 | **Problemas**       | Warnings de lint quebrando a pipeline do projeto |  
 | **Solução**         | Corrigir os erros de lint removendo variáveis não utilizadas |
 
-*Tabela 9: Atividade [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)*
+*Tabela 8: Atividade [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)*
 
-|  Atividade  10 |  Descrição |
+|  Atividade  7 |  Descrição |
 |-----------------|---|
 |**Responsáveis** | [João Pedro Chaves](https://github.com/JPedroCh) e [Jonathan Oliveira](https://github.com/Jonathan-Oliveira) |
 | **Issue**           | [issue#506](https://github.com/memeLab/Jandig/issues/506) |
@@ -126,9 +115,9 @@
 | **Problemas**       | Ao testar a aplicação em produção foi identificado um erro que o usuário conseguia acessar outra conta ao alterar o idioma. |  
 | **Solução**         |-|
 
-*Tabela 10: Atividade [João Pedro Chaves](https://github.com/JPedroCh) e [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)*
+*Tabela 9: Atividade [João Pedro Chaves](https://github.com/JPedroCh) e [Jonathan Oliveira](https://github.com/Jonathan-Oliveira)*
 
-|  Atividade 11 |  Descrição |
+|  Atividade 8 |  Descrição |
 |---------------------|---|
 |**Responsáveis**     | [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
 | **Issue**           | [issue#507](https://github.com/memeLab/Jandig/issues/507) |
@@ -137,25 +126,20 @@
 | **Problemas**       | Quantidade elevada de elementos sendo renderizados em um modal, que faz com que computadores mais lentos tenham dificuldade em executar a página  |  
 | **Solução**         | Criar um sistema de paginação para mostrar menos elementos por página  |
 
-*Tabela 11: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
+*Tabela 10: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
 
-| Atividade 12 | Descrição |
+| Atividade 9 | Descrição |
 |---------------------|---|
 |**Responsáveis**     | [Luiz Henrique](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
 | **Issue**           | [issue#509](https://github.com/memeLab/Jandig/issues/509) |
-| **Pull Request**    | [Translate and reorganize the help page #509](https://github.com/memeLab/Jandig/pull/510) |
+| **Pull Request**    | https://github.com/memeLab/Jandig/pull/510 (Merged) |
 | **O que foi feito** | Os três membros do grupo realizaram a tradução para inglês de páginas de ajuda do Jandig |
 | **Problemas**       | O membro Antonio teve problemas para executar a aplicação e ver as alterações funcionando   |  
 | **Solução**         | - |
 
-*Tabela 12: Atividade [Luiz Henrique](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
+*Tabela 11: Atividade [Luiz Henrique](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
 
-*Tabela 11: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
-
-
-*Tabela 13: Atividade [Luiz Henrique](https://github.com/luiz-hfz), [Pedro Victor](https://github.com/B3holder2), [Antonio Rangel Chaves](https://github.com/AntonioRangelC)*
-
-| Atividade 13 | Descrição |
+| Atividade 10 | Descrição |
 |---------------------|---|
 |**Responsáveis**     | [Yan Andrade](https://github.com/yandrade1305) |
 | **Issue**           | [issue#13](https://github.com/memeLab/Jandig/issues/13) |
@@ -164,9 +148,9 @@
 | **Problemas**       |  |  
 | **Solução**         | - |
 
-*Tabela 14: Atividade [Yan Andrade](https://github.com/yandrade1305)*
+*Tabela 12: Atividade [Yan Andrade](https://github.com/yandrade1305)*
 
-| Atividade 14 | Descrição |
+| Atividade 11 | Descrição |
 |---------------------|---|
 |**Responsáveis**     | [Yan Andrade](https://github.com/yandrade1305) |
 | **Issue**           | [issue#31](https://github.com/memeLab/Jandig/issues/31) |
@@ -175,9 +159,9 @@
 | **Problemas**       |  |  
 | **Solução**         | - |
 
-*Tabela 15: Atividade [Yan Andrade](https://github.com/yandrade1305)*
+*Tabela 13: Atividade [Yan Andrade](https://github.com/yandrade1305)*
 
-| Atividade 15 | Descrição |
+| Atividade 12 | Descrição |
 |---------------------|---|
 |**Responsáveis**     | [Yan Andrade](https://github.com/yandrade1305) |
 | **Issue**           | [issue#23](https://github.com/memeLab/Jandig/issues/23) |
@@ -186,4 +170,4 @@
 | **Problemas**       |  |  
 | **Solução**         | - |
 
-*Tabela 16: Atividade [Yan Andrade](https://github.com/yandrade1305)*
+*Tabela 14: Atividade [Yan Andrade](https://github.com/yandrade1305)*
