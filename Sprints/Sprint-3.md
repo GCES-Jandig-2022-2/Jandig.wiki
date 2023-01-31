@@ -5,6 +5,7 @@
 | Versão | Data | Modificação | Autor |
 |:-:|-|:-:|:-:|
 | 0.1 | 30/01/2023 | Criação do Documento sprint 3 | [Luiz Henrique](https://github.com/luiz-hfz) |
+| 0.2 | 31/01/2023 | Adicionado atividade 2 | [Brenno Oliveira](https://github.com/brenno-silva) |
 
 *Tabela 1: versionamento*
 
@@ -44,3 +45,14 @@
 | **Solução**         | - |
 
 *Tabela 3: Atividade [Luiz Henrique](https://github.com/luiz-hfz/)*
+
+|  Atividade  2 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Brenno Oliveira](https://github.com/brenno-silva/) |
+| **Issue**           | [issue#289](https://github.com/memeLab/Jandig/issues/289) |
+| **Pull Request**    | https://github.com/memeLab/Jandig/pull/517 (Aberto) |
+| **O que foi feito** | Adicionado validação ao tentar fazer o upload de arquivos com formato diferente de imagem ou vídeo na criação e edição de objetos. |
+| **Problemas**       | - |  
+| **Solução**         | - |
+
+*Tabela 4: Atividade [Brenno Oliveira](https://github.com/brenno-silva/)*
