@@ -4,7 +4,8 @@
  
 | Versão | Data | Modificação | Autor |
 |:-:|-|:-:|:-:|
-| 0.1 | 30/01/2023 | Criação do Documento sprint 3 | [Luiz Henrique](https://github.com/luiz-hfz) |
+| 0.1 | 08/02/2023 | Criação do Documento sprint 4 | [Luiz Henrique](https://github.com/luiz-hfz) |
+| 0.2 | 09/02/2023 | Adicionado atividade 2 |  [Brenno Oliveira](https://github.com/brenno-silva)
 
 *Tabela 1: versionamento*
 
@@ -44,3 +45,14 @@
 | **Solução**         | - |
 
 *Tabela 3: Atividade [Luiz Henrique](https://github.com/luiz-hfz/)*
+
+|  Atividade  2 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Brenno Oliveira](https://github.com/brenno-silva) |
+| **Issue**           | [issue#367](https://github.com/memeLab/Jandig/issues/367) |
+| **Pull Request**    | https://github.com/memeLab/Jandig/pull/528 (Aberto) |
+| **O que foi feito** | Adicionada validação ao nome e link de uma exposição. |
+| **Problemas**       | - |  
+| **Solução**         | - |
+
+*Tabela 4: Atividade [Brenno Oliveira](https://github.com/brenno-silva)*
