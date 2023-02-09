@@ -28,6 +28,6 @@
 | 15/0137770  |  [Lude Yuri](https://github.com/luderibeiro) | | | |
 | 19/0033681  |  [Luiz Henrique](https://github.com/luiz-hfz) | 19 | 6 | 3 |
 | 19/0036761  |  [Pedro Victor](https://github.com/B3holder2) | | | |
-| 18/0145363  |  [Yan Andrade](https://github.com/yandrade1305) | | | |
+| 18/0145363  |  [Yan Andrade](https://github.com/yandrade1305) | 1 | 1 | 0 |
 
 *Tabela 2: Registros Sprints [Luiz Henrique](https://github.com/luiz-hfz/)*
