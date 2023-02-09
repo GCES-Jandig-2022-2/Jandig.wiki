@@ -18,7 +18,7 @@
 
 ## Resultados
 
-| Matrícula | Aluno | Quantidade de Commits |  Quantidade de PR's Abertos | Quantidade de PR's Aceitos |
+| Matrícula | Aluno | Quantidade de Commits |  Quantidade de PR's | Quantidade de PR's Aceitos |
 | -- | -- | -- | -- | -- |
 | 18/0098021  |  [Antonio Rangel](https://github.com/AntonioRangelC) | 4 | 2 | 0 |
 | 19/0025379  |  [Brenno Oliveira](https://github.com/brenno-silva) | 6 | 2 | 1 |
@@ -27,7 +27,7 @@
 | 18/0103580  |  [Jonathan Jorge](https://github.com/Jonathan-Oliveira) | | | |
 | 15/0137770  |  [Lude Yuri](https://github.com/luderibeiro) | | | |
 | 19/0033681  |  [Luiz Henrique](https://github.com/luiz-hfz) | 19 | 6 | 3 |
-| 19/0036761  |  [Pedro Victor](https://github.com/B3holder2) | | | |
+| 19/0036761  |  [Pedro Victor](https://github.com/B3holder2) | 14 | 3 | 3 |
 | 18/0145363  |  [Yan Andrade](https://github.com/yandrade1305) | 1 | 1 | 0 |
 
 *Tabela 2: Registros Sprints [Luiz Henrique](https://github.com/luiz-hfz/)*
