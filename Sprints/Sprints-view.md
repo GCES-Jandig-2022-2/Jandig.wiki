@@ -23,7 +23,7 @@
 | 18/0098021  |  [Antonio Rangel](https://github.com/AntonioRangelC) | 4 | 2 | 0 |
 | 19/0025379  |  [Brenno Oliveira](https://github.com/brenno-silva) | 6 | 2 | 1 |
 | 14/0056068  |  [Cauê Mateus](https://github.com/caue96) | | | |
-| 18/0123203  |  [João Pedro](https://github.com/JPedroCh) | 5 | 3 | 1 |
+| 18/0123203  |  [João Pedro](https://github.com/JPedroCh) | 6 | 3 | 2 |
 | 18/0103580  |  [Jonathan Jorge](https://github.com/Jonathan-Oliveira) | | | |
 | 15/0137770  |  [Lude Yuri](https://github.com/luderibeiro) | | | |
 | 19/0033681  |  [Luiz Henrique](https://github.com/luiz-hfz) | 19 | 6 | 3 |
