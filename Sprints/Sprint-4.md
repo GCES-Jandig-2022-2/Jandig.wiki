@@ -7,6 +7,7 @@
 | 0.1 | 08/02/2023 | Criação do Documento sprint 4 | [Luiz Henrique](https://github.com/luiz-hfz) |
 | 0.2 | 09/02/2023 | Adicionado atividade 2 |  [Brenno Oliveira](https://github.com/brenno-silva) |
 | 0.3 | 09/02/2023 | Adicionando atividade 3 | [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
+| 0.3 | 09/02/2023 | Adicionando atividade 4 e 5 | [Yan Andrade de Sena](https://github.com/yandrade1305) |
 
 *Tabela 1: versionamento*
 
@@ -68,3 +69,26 @@
 | **Solução**         | - |
 
 *Tabela 5: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC), [João Pedro Alves da Silva Chaves](https://github.com/JPedroCh),  [Jonathan Jorge Barbosa Oliveira](https://github.com/Jonathan-Oliveira)*
+
+
+|  Atividade  4 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Yan Andrade de Sena](https://github.com/yandrade1305) |
+| **Issue**           | [issue#526](https://github.com/memeLab/Jandig/issues/526) |
+| **Pull Request**    | - |
+| **O que foi feito** | Foi identificado um bug onde ecistem trechos que não foram traduzidos de forma correta |
+| **Problemas**       | - |  
+| **Solução**         | - |
+
+*Tabela 6: Atividade [Yan Andrade de Sena](https://github.com/yandrade1305)*
+
+|  Atividade  5 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Yan Andrade de Sena](https://github.com/yandrade1305) |
+| **Issue**           | [issue#527](https://github.com/memeLab/Jandig/issues/527) |
+| **Pull Request**    | - |
+| **O que foi feito** | Foi identificado um parágrafo em português em uma documentação em inglês |
+| **Problemas**       | - |  
+| **Solução**         | - |
+
+*Tabela 7: Atividade [Yan Andrade de Sena](https://github.com/yandrade1305)*
