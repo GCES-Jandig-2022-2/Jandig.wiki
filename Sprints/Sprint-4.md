@@ -5,7 +5,8 @@
 | Versão | Data | Modificação | Autor |
 |:-:|-|:-:|:-:|
 | 0.1 | 08/02/2023 | Criação do Documento sprint 4 | [Luiz Henrique](https://github.com/luiz-hfz) |
-| 0.2 | 09/02/2023 | Adicionado atividade 2 |  [Brenno Oliveira](https://github.com/brenno-silva)
+| 0.2 | 09/02/2023 | Adicionado atividade 2 |  [Brenno Oliveira](https://github.com/brenno-silva) |
+| 0.3 | 09/02/2023 | Adicionando atividade 3 | [Antonio Rangel Chaves](https://github.com/AntonioRangelC) |
 
 *Tabela 1: versionamento*
 
@@ -56,3 +57,14 @@
 | **Solução**         | - |
 
 *Tabela 4: Atividade [Brenno Oliveira](https://github.com/brenno-silva)*
+
+|  Atividade  3 |  Descrição |
+|-----------------|---|
+|**Responsáveis** | [Antonio Rangel Chaves](https://github.com/AntonioRangelC), [João Pedro Alves da Silva Chaves](https://github.com/JPedroCh), [Jonathan Jorge Barbosa Oliveira](https://github.com/Jonathan-Oliveira) |
+| **Issue**           | [issue#518](https://github.com/memeLab/Jandig/issues/518) |
+| **Pull Request**    | https://github.com/memeLab/Jandig/pull/522 (Fechado) |
+| **O que foi feito** | Adicionados ícones dinâmicos da paginação e identificação da página atual |
+| **Problemas**       | - |  
+| **Solução**         | - |
+
+*Tabela 5: Atividade [Antonio Rangel Chaves](https://github.com/AntonioRangelC), [João Pedro Alves da Silva Chaves](https://github.com/JPedroCh),  [Jonathan Jorge Barbosa Oliveira](https://github.com/Jonathan-Oliveira)*
