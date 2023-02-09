@@ -24,7 +24,7 @@
 | 19/0025379  |  [Brenno Oliveira](https://github.com/brenno-silva) | 10 | 4 | 2 |
 | 14/0056068  |  [Cauê Mateus](https://github.com/caue96) | | | |
 | 18/0123203  |  [João Pedro](https://github.com/JPedroCh) | 6 | 3 | 2 |
-| 18/0103580  |  [Jonathan Jorge](https://github.com/Jonathan-Oliveira) | | | |
+| 18/0103580  |  [Jonathan Jorge](https://github.com/Jonathan-Oliveira) | 7 | 4 | 3|
 | 15/0137770  |  [Lude Yuri](https://github.com/luderibeiro) | | | |
 | 19/0033681  |  [Luiz Henrique](https://github.com/luiz-hfz) | 19 | 6 | 4 |
 | 19/0036761  |  [Pedro Victor](https://github.com/B3holder2) | 14 | 3 | 3 |
